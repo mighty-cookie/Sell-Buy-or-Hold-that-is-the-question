@@ -1,2 +1,2 @@
 ﻿# Sell-Buy-or-Hold-that-is-the-question
-Mostly futile attempt at trying to model cryptocurrency market by using hidden markov models (HMM).
+A mostly futile attempt at modeling the cryptocurrency market with Hidden Markov Models (HMMs).
